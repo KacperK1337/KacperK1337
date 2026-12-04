@@ -1,6 +1,6 @@
 <h3 align='left'>
   Mail:&nbsp;
-  <a href="mailto:kacper.kozminski1337@proton.me" target="_blank">
+  <a href="mailto:kacperk7331@gmail.com" target="_blank">
     <img height="30" src="https://github.com/ProtonMail/proton-bridge/blob/master/dist/raw/win%2Blin_icon_256x256.svg" alt="mail-link">
   </a>
   &nbsp;Linkedin:&nbsp;
